@@ -1,1 +1,0 @@
-- Add async behaviour for inserting data into arraylist for log collection
